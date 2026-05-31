@@ -1,0 +1,28 @@
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.mif
+*.xpr
+*.bit
+
+# Project directories (regeneratable from source)
+.Xil/
+*/runs/
+*/cache/
+*/hw/
+*/ip_user_files/
+*_cache/
+*_hw/
+
+# Simulation output
+*.wdb
+*.vcd
+*.ghw
+
+# Vivado backup files
+*.bak
+
+# OS clutter
+.DS_Store
+Thumbs.db
